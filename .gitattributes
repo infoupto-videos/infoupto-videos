@@ -39,3 +39,4 @@ cet_6_sawal_2.mp4 filter=lfs diff=lfs merge=lfs -text
 kuldhara_gaon.mp4 filter=lfs diff=lfs merge=lfs -text
 machli_baaghin.mp4 filter=lfs diff=lfs merge=lfs -text
 kuldhara_gaon_v2.mp4 filter=lfs diff=lfs merge=lfs -text
+panna_dhai_v2.mp4 filter=lfs diff=lfs merge=lfs -text
